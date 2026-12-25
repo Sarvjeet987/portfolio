@@ -160,11 +160,11 @@ document.addEventListener('DOMContentLoaded', () => {
             try {
                 const response = await fetch(form.action, {
                     method: 'POST',
-                    body: new FormData(form),
-                    headers: { 'Accept': 'application/json' }
+                    body: new URLSearchParams(new FormData(form))
                 });
+                const data = await response.json();
 
-                if (response.ok) {
+                if (data.result === 'success') {
                     if (formStatus) {
                         formStatus.textContent = '';
                         formStatus.className = 'form-status';
