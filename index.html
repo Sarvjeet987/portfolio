@@ -80,8 +80,16 @@
     </script>
     <noscript>
         <style>
-            .t-out, .t-end { opacity: 1 !important; visibility: visible !important; transform: none !important; }
-            #termCmd::after { content: "whoami"; }
+            .t-out,
+            .t-end {
+                opacity: 1 !important;
+                visibility: visible !important;
+                transform: none !important;
+            }
+
+            #termCmd::after {
+                content: "whoami";
+            }
         </style>
     </noscript>
 </head>
@@ -96,7 +104,8 @@
             <strong>Message sent!</strong>
             <span>Thanks for reaching out — Sarvjeet will get back to you soon.</span>
         </div>
-        <button type="button" class="success-toast-close" id="successToastClose" aria-label="Dismiss notification">&times;</button>
+        <button type="button" class="success-toast-close" id="successToastClose"
+            aria-label="Dismiss notification">&times;</button>
     </div>
 
     <!-- Nav -->
@@ -117,9 +126,11 @@
             <li><a href="#contactME"><button id="hireBtn">Hire Me</button></a></li>
         </ul>
         <div class="nav-actions">
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme"><i class="fa-solid fa-moon" id="themeIcon"></i></button>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme"><i
+                    class="fa-solid fa-moon" id="themeIcon"></i></button>
             <div class="menuIcon">
-                <button id="menuToggleBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menuList">
+                <button id="menuToggleBtn" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="menuList">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
@@ -140,8 +151,8 @@
                         reliable, production-ready software.</p>
                     <div class="hero-ctas">
                         <a href="#contactME"><button class="btn-primary">Hire Me</button></a>
-                        <a href="https://drive.google.com/file/d/1IvRXbjgb6ktro1CJtRo--YtNU-hYTtOW/view"
-                            target="_blank" rel="noopener noreferrer" class="btn-outline">Download Resume</a>
+                        <a href="https://drive.google.com/file/d/1IvRXbjgb6ktro1CJtRo--YtNU-hYTtOW/view" target="_blank"
+                            rel="noopener noreferrer" class="btn-outline">Download Resume</a>
                     </div>
                     <div class="hero-meta">
                         <div><strong>3+</strong>Years of hands-on coding</div>
@@ -158,13 +169,19 @@
                             <span class="terminal-title">sarvjeet@techsarvjeet:~</span>
                         </div>
                         <div class="terminal-body" id="terminalBody">
-                            <div class="t-line"><span class="prompt">$</span> <span class="cmd" id="termCmd" data-text="whoami"></span><span class="t-cursor" id="termCursorCmd"></span></div>
-                            <div class="t-line t-out"><span class="key">name</span>: <span class="val">"Sarvjeet Kumar"</span></div>
-                            <div class="t-line t-out"><span class="key">role</span>: <span class="val">"Full Stack Web Developer"</span></div>
-                            <div class="t-line t-out"><span class="key">stack</span>: <span class="val">["PHP", "Laravel", "React", "Node"]</span></div>
-                            <div class="t-line t-out"><span class="key">location</span>: <span class="val">"New Delhi, IN"</span></div>
+                            <div class="t-line"><span class="prompt">$</span> <span class="cmd" id="termCmd"
+                                    data-text="whoami"></span><span class="t-cursor" id="termCursorCmd"></span></div>
+                            <div class="t-line t-out"><span class="key">name</span>: <span class="val">"Sarvjeet
+                                    Kumar"</span></div>
+                            <div class="t-line t-out"><span class="key">role</span>: <span class="val">"Full Stack Web
+                                    Developer"</span></div>
+                            <div class="t-line t-out"><span class="key">stack</span>: <span class="val">["PHP",
+                                    "Laravel", "React", "Node"]</span></div>
+                            <div class="t-line t-out"><span class="key">location</span>: <span class="val">"New Delhi,
+                                    IN"</span></div>
                             <div class="t-line t-out comment">// open to freelance &amp; full-time roles</div>
-                            <div class="t-line t-out terminal-status"><span class="status-dot"></span> status: available for opportunities</div>
+                            <div class="t-line t-out terminal-status"><span class="status-dot"></span> status: available
+                                for opportunities</div>
                             <div class="t-line t-end"><span class="prompt">$</span> <span class="t-cursor"></span></div>
                         </div>
                     </div>
@@ -198,17 +215,24 @@
                                 </div>
 
                                 <div class="reel-controls">
-                                    <button type="button" class="reel-btn" id="reelPlay" aria-label="Pause video"><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
-                                    <button type="button" class="reel-btn reel-btn--hint" id="reelMute" aria-label="Unmute video"><i class="fa-solid fa-volume-xmark" aria-hidden="true"></i></button>
+                                    <button type="button" class="reel-btn" id="reelPlay" aria-label="Pause video"><i
+                                            class="fa-solid fa-pause" aria-hidden="true"></i></button>
+                                    <button type="button" class="reel-btn reel-btn--hint" id="reelMute"
+                                        aria-label="Unmute video"><i class="fa-solid fa-volume-xmark"
+                                            aria-hidden="true"></i></button>
                                 </div>
 
-                                <button type="button" class="reel-center-play" id="reelCenter" aria-label="Play video" hidden><i class="fa-solid fa-play" aria-hidden="true"></i></button>
+                                <button type="button" class="reel-center-play" id="reelCenter" aria-label="Play video"
+                                    hidden><i class="fa-solid fa-play" aria-hidden="true"></i></button>
 
-                                <div class="reel-badge" aria-hidden="true"><span class="reel-dot"></span> Reel &middot; <span id="reelTime">0:17</span></div>
+                                <div class="reel-badge" aria-hidden="true"><span class="reel-dot"></span> Reel &middot;
+                                    <span id="reelTime">0:17</span></div>
 
-                                <div class="reel-progress" id="reelProgress" aria-hidden="true"><span id="reelProgressFill"></span></div>
+                                <div class="reel-progress" id="reelProgress" aria-hidden="true"><span
+                                        id="reelProgressFill"></span></div>
                             </div>
-                            <figcaption class="reel-caption">Focused Developer Mindset &mdash; how I approach my work.</figcaption>
+                            <figcaption class="reel-caption">Focused Developer Mindset &mdash; how I approach my work.
+                            </figcaption>
                         </figure>
                     </div>
                     <div class="aboutText">
@@ -227,7 +251,7 @@
                                 I specialize in translating real business requirements into clean, maintainable
                                 backend architecture and responsive, accessible frontend interfaces. I care about
                                 writing code that's easy to read a year later, following <strong>UI/UX
-                                principles</strong>, and shipping products people actually enjoy using.
+                                    principles</strong>, and shipping products people actually enjoy using.
                             </p>
                         </div>
 
@@ -400,7 +424,8 @@
                 <div class="servisesCard" data-aos="fade-up" data-aos-duration="900">
                     <div class="card">
                         <div class="icon">
-                            <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="" role="presentation">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt=""
+                                role="presentation">
                         </div>
                         <h3>UI/UX-Focused Web Design</h3>
                         <p>Modern, user-centric interfaces that combine aesthetics with usability, so every layout
@@ -408,7 +433,8 @@
                     </div>
                     <div class="card">
                         <div class="icon">
-                            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828911.png" alt="" role="presentation">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828911.png" alt=""
+                                role="presentation">
                         </div>
                         <h3>Custom Full Stack Development</h3>
                         <p>From landing pages to full applications, built with PHP/Laravel or the MERN stack —
@@ -416,7 +442,8 @@
                     </div>
                     <div class="card">
                         <div class="icon">
-                            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828919.png" alt="" role="presentation">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828919.png" alt=""
+                                role="presentation">
                         </div>
                         <h3>Interactive &amp; Dynamic Websites</h3>
                         <p>Smooth animations, transitions, and interactive experiences using React and modern
@@ -424,14 +451,16 @@
                     </div>
                     <div class="card">
                         <div class="icon">
-                            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828940.png" alt="" role="presentation">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828940.png" alt=""
+                                role="presentation">
                         </div>
                         <h3>Mobile-First Responsive Design</h3>
                         <p>Every website is built to work flawlessly across mobile, tablet, and desktop devices.</p>
                     </div>
                     <div class="card">
                         <div class="icon">
-                            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt="" role="presentation">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1170/1170576.png" alt=""
+                                role="presentation">
                         </div>
                         <h3>Performance &amp; SEO Optimization</h3>
                         <p>Improving site speed, accessibility, and search ranking following current on-page SEO
@@ -439,7 +468,8 @@
                     </div>
                     <div class="card">
                         <div class="icon">
-                            <img src="https://cdn-icons-png.flaticon.com/512/2991/2991108.png" alt="" role="presentation">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2991/2991108.png" alt=""
+                                role="presentation">
                         </div>
                         <h3>API Integration &amp; Architecture</h3>
                         <p>Connecting backend services and structuring scalable frontend/backend architecture for
@@ -486,8 +516,10 @@
                             <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span>
                         </div>
                         <div class="case-card-footer">
-                            <button class="proj-btn" data-enc="kIKX9zHPwXEvGqBFvvhalMqIOCrJGbikznGzh0V+2ERKheaVQFuBXWieg/XB1jmexS16OtW5eF40A7KyuESHqPwr2XE=">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
+                            <button class="proj-btn"
+                                data-enc="kIKX9zHPwXEvGqBFvvhalMqIOCrJGbikznGzh0V+2ERKheaVQFuBXWieg/XB1jmexS16OtW5eF40A7KyuESHqPwr2XE=">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i
+                                    class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
                             </button>
                         </div>
                     </div>
@@ -520,8 +552,10 @@
                             <span>Python</span><span>Flask</span><span>MongoDB</span><span>JavaScript</span>
                         </div>
                         <div class="case-card-footer">
-                            <button class="proj-btn" data-enc="wxH5Hw2hEDRy70Tj+gYl3cumPyDAaKpF3spFEX2fWnfZwdh2XS3XZZOypB/NUuOWLt1MACNnF7x0cUwFPh6hRI3p">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
+                            <button class="proj-btn"
+                                data-enc="wxH5Hw2hEDRy70Tj+gYl3cumPyDAaKpF3spFEX2fWnfZwdh2XS3XZZOypB/NUuOWLt1MACNnF7x0cUwFPh6hRI3p">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i
+                                    class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
                             </button>
                         </div>
                     </div>
@@ -548,8 +582,10 @@
                             <span>JavaScript</span><span>HTML/CSS</span><span>Backend API</span>
                         </div>
                         <div class="case-card-footer">
-                            <button class="proj-btn" data-enc="PO0K9tbfEuxyMyUGacgvGfk6aNF3bdOG6BcW8iLLbHEI1Ga2Df0EiwIz7uyo0nSYKEZgrJJDB7IEkqbQ5stNq5gt">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
+                            <button class="proj-btn"
+                                data-enc="PO0K9tbfEuxyMyUGacgvGfk6aNF3bdOG6BcW8iLLbHEI1Ga2Df0EiwIz7uyo0nSYKEZgrJJDB7IEkqbQ5stNq5gt">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i
+                                    class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
                             </button>
                         </div>
                     </div>
@@ -571,8 +607,10 @@
                             <span>JavaScript</span><span>HTML/CSS</span><span>Checkout Flow</span>
                         </div>
                         <div class="case-card-footer">
-                            <button class="proj-btn" data-enc="O9a8bpy9M9yVQpVptmcC7AfzHVsBVkkJ5itzkla2y8+TetKwVgPdm2ixFwBU0YDu3B0gZ4qL0gops9mOF7v2SNU=">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
+                            <button class="proj-btn"
+                                data-enc="O9a8bpy9M9yVQpVptmcC7AfzHVsBVkkJ5itzkla2y8+TetKwVgPdm2ixFwBU0YDu3B0gZ4qL0gops9mOF7v2SNU=">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i
+                                    class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
                             </button>
                         </div>
                     </div>
@@ -594,8 +632,10 @@
                             <span>JavaScript</span><span>API Integration</span>
                         </div>
                         <div class="case-card-footer">
-                            <button class="proj-btn" data-enc="j8OHkinrGBNIHItJ0qh0IaeH+/icCgM69bpF1ISaQ72ce2ZWFFhRwW0QEFqPs7R0t8cDBfpsg5eyIeKl1WrLqW4R">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
+                            <button class="proj-btn"
+                                data-enc="j8OHkinrGBNIHItJ0qh0IaeH+/icCgM69bpF1ISaQ72ce2ZWFFhRwW0QEFqPs7R0t8cDBfpsg5eyIeKl1WrLqW4R">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i
+                                    class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
                             </button>
                         </div>
                     </div>
@@ -617,8 +657,10 @@
                             <span>JavaScript</span><span>HTML/CSS</span>
                         </div>
                         <div class="case-card-footer">
-                            <button class="proj-btn" data-enc="Qiw/ZDB4ubZaLtNyYgk05qwAT/ssaTypTiafS7nfgvst61ThwPgLYQ+w5+2zaTlut3ERq5wZdqooXyswUW/d93wD1/CKi9E=">
-                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
+                            <button class="proj-btn"
+                                data-enc="Qiw/ZDB4ubZaLtNyYgk05qwAT/ssaTypTiafS7nfgvst61ThwPgLYQ+w5+2zaTlut3ERq5wZdqooXyswUW/d93wD1/CKi9E=">
+                                <i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub <i
+                                    class="fa-solid fa-lock proj-lock" aria-hidden="true"></i>
                             </button>
                         </div>
                     </div>
@@ -628,7 +670,8 @@
         </section>
 
         <!-- Project access (PIN gate) -->
-        <div id="pinOverlay" class="pin-overlay" role="dialog" aria-modal="true" aria-labelledby="pinTitle" aria-hidden="true">
+        <div id="pinOverlay" class="pin-overlay" role="dialog" aria-modal="true" aria-labelledby="pinTitle"
+            aria-hidden="true">
             <div class="pin-box" id="pinBox">
                 <button type="button" class="pin-close" id="pinClose" aria-label="Close">&times;</button>
                 <div class="pin-icon"><i class="fa-solid fa-lock" id="pinIcon" aria-hidden="true"></i></div>
@@ -636,23 +679,32 @@
                 <h2 class="when-idle" id="pinTitle">Private Repository</h2>
                 <h2 class="when-success">Access granted</h2>
 
-                <p class="pin-sub when-idle">Enter the 6-digit access PIN to view <strong id="pinProjectName">this project</strong> on GitHub.</p>
+                <p class="pin-sub when-idle">Enter the 6-digit access PIN to view <strong id="pinProjectName">this
+                        project</strong> on GitHub.</p>
                 <p class="pin-sub when-success" id="pinSuccessText">Opening the repository on GitHub…</p>
 
                 <div class="pin-inputs when-idle" id="pinInputs">
-                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="PIN digit 1">
-                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="PIN digit 2">
-                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="PIN digit 3">
-                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="PIN digit 4">
-                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="PIN digit 5">
-                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off" aria-label="PIN digit 6">
+                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off"
+                        aria-label="PIN digit 1">
+                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off"
+                        aria-label="PIN digit 2">
+                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off"
+                        aria-label="PIN digit 3">
+                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off"
+                        aria-label="PIN digit 4">
+                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off"
+                        aria-label="PIN digit 5">
+                    <input type="password" inputmode="numeric" pattern="[0-9]*" maxlength="1" autocomplete="off"
+                        aria-label="PIN digit 6">
                 </div>
                 <p class="pin-error when-idle" id="pinError" role="alert"></p>
                 <button type="button" class="pin-submit when-idle" id="pinSubmit">Unlock</button>
 
-                <a class="pin-open" id="pinOpenLink" href="#" target="_blank" rel="noopener noreferrer" hidden>Open on GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                <a class="pin-open" id="pinOpenLink" href="#" target="_blank" rel="noopener noreferrer" hidden>Open on
+                    GitHub <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
 
-                <p class="pin-help when-idle">Don't have a PIN? <a href="#contactME" id="pinRequest">Request access</a></p>
+                <p class="pin-help when-idle">Don't have a PIN? <a href="#contactME" id="pinRequest">Request access</a>
+                </p>
             </div>
         </div>
 
@@ -732,7 +784,9 @@
 
                     <div class="card">
                         <div class="card-image">
-                            <img src="interIMG.png" alt="DataSoftixs Web Development Internship certificate awarded to Sarvjeet Kumar" loading="lazy">
+                            <img src="interIMG.png"
+                                alt="DataSoftixs Web Development Internship certificate awarded to Sarvjeet Kumar"
+                                loading="lazy">
                         </div>
                         <div class="card-content">
                             <h3>Web Development Internship</h3>
@@ -743,8 +797,11 @@
 
                     <div class="card">
                         <div class="card-image">
-                            <img src="hackindia.png" alt="HackIndia 2025 Certificate of Participation for Sarvjeet Kumar" loading="lazy">
-                            <img src="appreacition.png" alt="DevTown Certificate of Appreciation for community contribution" style="margin-top: 16px;" loading="lazy">
+                            <img src="hackindia.png"
+                                alt="HackIndia 2025 Certificate of Participation for Sarvjeet Kumar" loading="lazy">
+                            <img src="appreacition.png"
+                                alt="DevTown Certificate of Appreciation for community contribution"
+                                style="margin-top: 16px;" loading="lazy">
                         </div>
                         <div class="card-content">
                             <h3>HackIndia 2025 &amp; DevTown Appreciation</h3>
@@ -755,7 +812,8 @@
 
                     <div class="card">
                         <div class="card-image">
-                            <img src="cumpusA.png" alt="DevTown Campus Ambassador certification for Sarvjeet Kumar" loading="lazy">
+                            <img src="cumpusA.png" alt="DevTown Campus Ambassador certification for Sarvjeet Kumar"
+                                loading="lazy">
                         </div>
                         <div class="card-content">
                             <h3>DevTown Campus Ambassador</h3>
@@ -802,7 +860,8 @@
                 </div>
                 <div class="blog-teaser-footer">
                     <a href="blog.html" class="btn-outline homeText" style="display:inline-block;">
-                        <button class="resumeBTN" type="button" onclick="window.location.href='blog.html'">Visit the Blog</button>
+                        <button class="resumeBTN" type="button" onclick="window.location.href='blog.html'">Visit the
+                            Blog</button>
                     </a>
                 </div>
             </div>
@@ -824,7 +883,8 @@
                         <p><a href="mailto:techsarvjeet123@gmail.com">techsarvjeet123@gmail.com</a></p>
 
                         <h3 style="margin-top: 1.6rem;">Website</h3>
-                        <p><a href="https://sarvjeet987.github.io/portfolio/" target="_blank" rel="noopener noreferrer">sarvjeet987.github.io/portfolio</a></p>
+                        <p><a href="https://sarvjeet987.github.io/portfolio/" target="_blank"
+                                rel="noopener noreferrer">sarvjeet987.github.io/portfolio</a></p>
 
                         <h3 style="margin-top: 1.6rem;">Phone</h3>
                         <p><a href="tel:+918651465896">+91 8651465896</a></p>
@@ -842,17 +902,28 @@
                         </div>
 
                         <div class="social-icons">
-                            <a href="https://www.facebook.com/profile.php?id=100068092726962" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-                            <a href="https://github.com/Sarvjeet987" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                            <a href="https://www.instagram.com/techsarvjeet/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                            <a href="https://www.linkedin.com/in/%F0%9D%97%A6%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%83%F0%9D%97%B7%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81-%F0%9D%97%9E%F0%9D%98%82%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BF-4b0488251/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                            <a href="https://youtube.com/@tech.sarvjeet?si=l_ByVPaYG1SvGUt9" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-square-youtube"></i></a>
+                            <a href="https://www.facebook.com/profile.php?id=100068092726962" target="_blank"
+                                rel="noopener noreferrer" aria-label="Facebook"><i
+                                    class="fa-brands fa-facebook"></i></a>
+                            <a href="https://github.com/Sarvjeet987" target="_blank" rel="noopener noreferrer"
+                                aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.instagram.com/techsarvjeet/?hl=en" target="_blank"
+                                rel="noopener noreferrer" aria-label="Instagram"><i
+                                    class="fa-brands fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/in/%F0%9D%97%A6%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%83%F0%9D%97%B7%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81-%F0%9D%97%9E%F0%9D%98%82%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BF-4b0488251/"
+                                target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
+                                    class="fa-brands fa-linkedin"></i></a>
+                            <a href="https://youtube.com/@tech.sarvjeet?si=l_ByVPaYG1SvGUt9" target="_blank"
+                                rel="noopener noreferrer" aria-label="YouTube"><i
+                                    class="fa-brands fa-square-youtube"></i></a>
                         </div>
                     </div>
 
                     <div class="contact-form">
                         <h3>Get In Touch</h3>
-                        <form id="contactForm" action="https://formspree.io/f/mldwooyg" method="POST" novalidate>
+                        <form id="contactForm" action="https://script.google.com/macros/s/AKfycbwTM-BP6k3Z7IvvhOPuzQ3rceOAUgfPOTWWYsrI_v9vNuyJgudF-i-B1CiNeJzPvaBB/exec" method="POST" novalidate>
+                            <input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none"
+                                aria-hidden="true">
                             <div class="form-group">
                                 <div class="input-icon-wrap">
                                     <i class="fa-solid fa-user" aria-hidden="true"></i>
@@ -873,7 +944,8 @@
                             <div class="input-icon-wrap input-icon-wrap--textarea">
                                 <i class="fa-solid fa-message" aria-hidden="true"></i>
                                 <label for="messageInput" class="visually-hidden">Message</label>
-                                <textarea id="messageInput" name="message" placeholder="Your message *" required></textarea>
+                                <textarea id="messageInput" name="message" placeholder="Your message *"
+                                    required></textarea>
                             </div>
                             <button type="submit" id="contactSubmitBtn">
                                 <span class="btn-label">Send Message</span>
@@ -891,11 +963,17 @@
     <footer>
         <div class="footer">
             <div class="social-icons">
-                <a href="https://www.facebook.com/profile.php?id=100068092726962" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-                <a href="https://github.com/Sarvjeet987" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.instagram.com/techsarvjeet/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/in/%F0%9D%97%A6%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%83%F0%9D%97%B7%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81-%F0%9D%97%9E%F0%9D%98%82%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BF-4b0488251/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://youtube.com/@tech.sarvjeet?si=l_ByVPaYG1SvGUt9" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-square-youtube"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100068092726962" target="_blank"
+                    rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://github.com/Sarvjeet987" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/techsarvjeet/?hl=en" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/%F0%9D%97%A6%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%83%F0%9D%97%B7%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81-%F0%9D%97%9E%F0%9D%98%82%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BF-4b0488251/"
+                    target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://youtube.com/@tech.sarvjeet?si=l_ByVPaYG1SvGUt9" target="_blank"
+                    rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-square-youtube"></i></a>
             </div>
             <div class="text">
                 <p>© 2026 Crafted with care by <a href="#hom">Sarvjeet Kumar</a>. All Rights Reserved.</p>
