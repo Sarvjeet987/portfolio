@@ -673,6 +673,53 @@ document.addEventListener('DOMContentLoaded', () => {
         revealEls.forEach((el) => el.classList.add('in-view'));
     }
 
+
+    /* ---------------- Testimonial slider ---------------- */
+    const tSlider = document.getElementById('tSlider');
+    if (tSlider) {
+        const track = tSlider.querySelector('.t-track');
+        const slides = tSlider.querySelectorAll('.t-slide');
+        const dotsBox = tSlider.querySelector('.t-dots');
+        const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        let current = 0;
+        let timer = null;
+        let startX = 0;
+
+        const dots = Array.from(slides, (_, i) => {
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.setAttribute('aria-label', 'Show slide ' + (i + 1));
+            dot.addEventListener('click', () => go(i));
+            dotsBox.appendChild(dot);
+            return dot;
+        });
+
+        function go(i) {
+            current = (i + slides.length) % slides.length;
+            track.style.transform = `translateX(-${current * 100}%)`;
+            dots.forEach((d, n) => d.classList.toggle('active', n === current));
+            slides.forEach((s, n) => { s.inert = n !== current; });
+        }
+
+        const stop = () => clearInterval(timer);
+        const play = () => {
+            stop();
+            if (!calm) timer = setInterval(() => go(current + 1), 5000);
+        };
+
+        tSlider.addEventListener('mouseenter', stop);
+        tSlider.addEventListener('mouseleave', play);
+        tSlider.addEventListener('touchstart', (e) => { stop(); startX = e.touches[0].clientX; }, { passive: true });
+        tSlider.addEventListener('touchend', (e) => {
+            const diff = e.changedTouches[0].clientX - startX;
+            if (Math.abs(diff) > 50) go(current + (diff < 0 ? 1 : -1));
+            play();
+        });
+
+        go(0);
+        play();
+    }
+
     /* ---------------- AOS init ---------------- */
     if (window.AOS) {
         AOS.init({ once: true });
