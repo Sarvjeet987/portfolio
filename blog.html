@@ -9,15 +9,17 @@
     <meta name="title" content="Blog | Sarvjeet Kumar — Full Stack Web Developer">
     <meta name="description"
         content="Case studies, tutorials, and SEO notes from Sarvjeet Kumar, a Full Stack Web Developer in New Delhi working with PHP, Laravel, MySQL, and the MERN stack.">
-    <meta name="keywords" content="Sarvjeet Kumar blog, PHP Laravel tutorials, MERN stack case studies, web developer blog India">
+    <meta name="keywords"
+        content="Sarvjeet Kumar blog, PHP Laravel tutorials, MERN stack case studies, web developer blog India">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://sarvjeet987.github.io/portfolio/blog.html" />
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://sarvjeet987.github.io/portfolio/blog.html">
     <meta property="og:title" content="Blog | Sarvjeet Kumar — Full Stack Web Developer">
-    <meta property="og:description" content="Case studies, tutorials, and SEO notes from a Full Stack Web Developer in New Delhi.">
-    <meta property="og:image" content="https://sarvjeet987.github.io/portfolio/og-image.jpg">
+    <meta property="og:description"
+        content="Case studies, tutorials, and SEO notes from a Full Stack Web Developer in New Delhi.">
+    <meta property="og:image" content="https://sarvjeet987.github.io/portfolio/e.jpg">
 
     <meta name="theme-color" content="#021326">
 
@@ -159,6 +161,32 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        .blog-grid {
+            align-items: start
+        }
+
+        .blog-post-card summary {
+            cursor: pointer;
+            color: var(--brand-red);
+            font-weight: 600
+        }
+
+        .blog-loader {
+            width: 34px;
+            height: 34px;
+            margin: 36px auto 0;
+            border: 3px solid var(--border-subtle);
+            border-top-color: var(--brand-red);
+            border-radius: 50%;
+            animation: blog-spin .8s linear infinite
+        }
+
+        @keyframes blog-spin {
+            to {
+                transform: rotate(360deg)
+            }
+        }
     </style>
 </head>
 
@@ -176,15 +204,18 @@
             <li><a href="index.html#about" class="cool-link">About</a></li>
             <li><a href="index.html#experience" class="cool-link">Experience</a></li>
             <li><a href="index.html#servisess" class="cool-link">Services</a></li>
+           <li><a href="index.html#freelance" class="cool-link">Work With Me</a></li>
             <li><a href="index.html#proj" class="cool-link">Projects</a></li>
             <li><a href="blog.html" class="cool-link active">Blog</a></li>
             <li><a href="index.html#contactME" class="cool-link">Contact</a></li>
             <li><a href="index.html#contactME"><button id="hireBtn">Hire Me</button></a></li>
         </ul>
         <div class="nav-actions">
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme"><i class="fa-solid fa-moon" id="themeIcon"></i></button>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme"><i
+                    class="fa-solid fa-moon" id="themeIcon"></i></button>
             <div class="menuIcon">
-                <button id="menuToggleBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menuList">
+                <button id="menuToggleBtn" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="menuList">
                     <i class="fa-solid fa-bars"></i>
                 </button>
             </div>
@@ -201,57 +232,258 @@
 
         <section class="blog-list" aria-label="Blog posts">
             <div class="blog-grid">
-
                 <article class="blog-post-card">
-                    <div class="meta"><span class="tag">Case Study</span> · 6 min read</div>
+                    <div class="meta"><span class="tag">Case Study</span></div>
                     <h2>Building a Role-Based Healthcare Booking Flow</h2>
-                    <p>How I approached appointment scheduling, patient roles, and access control for a
-                        healthcare-style web app — covering the architecture decisions and trade-offs in general
-                        terms, without disclosing client-specific details.</p>
-                    <a href="#" class="read-more">Read more →</a>
+                    <p>Who can book, view and change an appointment?</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Start by listing roles and what each may do. Check permissions on the server, not only by
+                            hiding buttons. Use clear statuses such as booked, completed and cancelled, and record who
+                            changed them. Collect only the patient data you need.</p>
+                    </details>
                 </article>
-
                 <article class="blog-post-card">
-                    <div class="meta"><span class="tag">Tutorial</span> · 8 min read</div>
-                    <h2>JWT Authentication in a MERN App, Step by Step</h2>
-                    <p>A practical walkthrough of implementing secure JWT-based authentication and role-based
-                        authorization across RESTful APIs, based on what I built for the BookStore learning
-                        platform.</p>
-                    <a href="#" class="read-more">Read more →</a>
+                    <div class="meta"><span class="tag">MERN</span></div>
+                    <h2>JWT Authentication in a MERN App</h2>
+                    <p>A simple and safer login flow with React, Express and MongoDB.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Hash passwords with bcrypt. After login, sign a short-lived token and verify it in Express
+                            middleware. Keep the secret in an environment variable. Prefer an HttpOnly cookie with CSRF
+                            protection, and never put private data in the token.</p>
+                    </details>
                 </article>
-
                 <article class="blog-post-card">
-                    <div class="meta"><span class="tag">SEO</span> · 5 min read</div>
+                    <div class="meta"><span class="tag">Laravel</span></div>
+                    <h2>Structuring a Laravel Project for the Long Term</h2>
+                    <p>Small habits that make later changes easier.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Keep controllers short, move validation into Form Requests and shared logic into services.
+                            Change the database only through migrations. Name your routes, and use eager loading to
+                            avoid repeated queries.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">MySQL</span></div>
+                    <h2>How to Speed Up a Slow MySQL Query</h2>
+                    <p>Measure first, then add the right index.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Run EXPLAIN to see how many rows are scanned. Index columns used in WHERE, JOIN and ORDER BY,
+                            select only the columns you need and paginate long lists. Test again after each change.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">JavaScript</span></div>
+                    <h2>Send a Static Website Contact Form to Google Sheets</h2>
+                    <p>Save messages and get email alerts without your own server.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Create a Google Apps Script web app with a doPost function that adds a row and sends an
+                            email. Deploy it for “Anyone”, post the form with fetch and URLSearchParams, and add a
+                            hidden honeypot field against spam.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">SEO</span></div>
                     <h2>On-Page SEO Checklist for Developer Portfolios</h2>
-                    <p>The meta tags, heading hierarchy, canonical URLs, and schema markup I used to make this
-                        portfolio search-friendly — and how you can apply the same checklist to yours.</p>
-                    <a href="#" class="read-more">Read more →</a>
+                    <p>Help search engines and visitors understand your work.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Write a unique title and description, use one main heading, add a canonical URL, Person
+                            schema and alt text, submit a sitemap in Search Console and show real projects. None of this
+                            guarantees a ranking.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">AI and Python</span></div>
+                    <h2>Adding a Chatbot to a Flask Web App</h2>
+                    <p>Keep it helpful, limited and honest.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Decide which questions the bot may answer. Call AI services from the server so keys stay
+                            private, limit message length and request rate, and offer a human contact. A health bot
+                            should not diagnose.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">Career</span></div>
+                    <h2>My Web Designing Internship at Alpha Media</h2>
+                    <p>Working on real client websites.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>I developed the Radiant Safety System website and designed and deployed the KF Systems site,
+                            managing deployment through cPanel. Real projects taught me to test on different screens and
+                            check the live site after every upload.</p>
+                    </details>
                 </article>
 
                 <article class="blog-post-card">
-                    <div class="meta"><span class="tag">Backend</span> · 7 min read</div>
-                    <h2>Structuring a Laravel + MySQL Project for Long-Term Maintainability</h2>
-                    <p>Patterns I follow for migrations, model relationships, and route organization when starting a
-                        new Laravel project from scratch.</p>
-                    <a href="#" class="read-more">Read more →</a>
+                    <div class="meta"><span class="tag">Freelance</span></div>
+                    <h2>How to Explain Your Website Idea to a Developer</h2>
+                    <p>You do not need technical words to get started.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Write down what your business does, who your customers are and what a visitor should do, such
+                            as call, book or buy. Share two websites you like, your logo and photos, your budget and
+                            your deadline. This avoids confusion and repeated changes.</p>
+                    </details>
                 </article>
-
                 <article class="blog-post-card">
-                    <div class="meta"><span class="tag">Project Notes</span> · 6 min read</div>
-                    <h2>Adding an AI Chatbot to a Flask Web App</h2>
-                    <p>Lessons from wiring up a basic AI-assisted chatbot into the Next-Gen Digi-Health project,
-                        including what I'd do differently next time.</p>
-                    <a href="#" class="read-more">Read more →</a>
+                    <div class="meta"><span class="tag">Freelance</span></div>
+                    <h2>What Decides the Cost of a Website?</h2>
+                    <p>Know what you are paying for before you start.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Cost depends on the number of pages, custom design, features such as login or payment,
+                            content writing and integrations. Domain and hosting are usually separate yearly costs. Ask
+                            for a written scope that lists what is included and what is extra.</p>
+                    </details>
                 </article>
-
                 <article class="blog-post-card">
-                    <div class="meta"><span class="tag">Career</span> · 4 min read</div>
-                    <h2>What I Learned Interning at Alpha Media</h2>
-                    <p>Reflections from my Web Designing internship — deploying real client sites via cPanel and
-                        working within agency timelines.</p>
-                    <a href="#" class="read-more">Read more →</a>
+                    <div class="meta"><span class="tag">Freelance</span></div>
+                    <h2>Static Website or Web Application: Which Do You Need?</h2>
+                    <p>Choose based on the work your website must do.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>A static or simple business website is good for showing services, photos and contact details.
+                            A web application is needed when people log in, book, order or manage records. Start with
+                            what you need now and add features as your business grows.</p>
+                    </details>
                 </article>
-
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">Freelance</span></div>
+                    <h2>Website Launch Checklist for Small Businesses</h2>
+                    <p>A few checks save trouble after going live.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Test every form and link on a phone and a computer. Turn on HTTPS, submit your sitemap in
+                            Search Console and take a backup. Make sure the domain and hosting accounts are in your own
+                            name and you know the renewal dates.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">PHP</span></div>
+                    <h2>PHP Form Security Basics</h2>
+                    <p>Never trust input just because it came from your form.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Validate on the server, use prepared statements against SQL injection and escape output to
+                            prevent XSS. Add CSRF protection and store passwords with password_hash().</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">React</span></div>
+                    <h2>Managing State in React Without Confusion</h2>
+                    <p>Simple state makes fewer bugs.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Keep state close to where it is used and lift it up only when components share it. Calculate
+                            derived values during rendering and give list items stable keys.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">Node.js</span></div>
+                    <h2>Error Handling in an Express API</h2>
+                    <p>Clear errors help users and developers.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Use one error-handling middleware, return correct status codes and keep a consistent JSON
+                            shape. Log details on the server, but never send stack traces to users.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">MongoDB</span></div>
+                    <h2>Embed or Reference in MongoDB?</h2>
+                    <p>Design around how your app reads data.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Embed small data that is read together. Use references for data that keeps growing or is
+                            shared. Add indexes for your most common queries.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">CSS</span></div>
+                    <h2>Mobile-First Responsive Design</h2>
+                    <p>Start with the smallest screen.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Build a clean single column first, then add min-width media queries. Use flexbox and grid,
+                            fluid images, readable text and buttons that are easy to tap.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">Git</span></div>
+                    <h2>A Simple Git Routine for Safer Work</h2>
+                    <p>Small commits are easy to check and undo.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Run git status before adding files, commit one change at a time with a clear message and keep
+                            secrets out of the repository. Pull before you push.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">Hosting</span></div>
+                    <h2>Deploying a Website with cPanel</h2>
+                    <p>Upload carefully and verify afterwards.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Take a backup, upload to the correct web root, check the database settings and enable SSL.
+                            Then test pages and forms on the live domain.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">API</span></div>
+                    <h2>Connecting a Website to a CRM</h2>
+                    <p>Stop copying leads by hand.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Send data from the server so API tokens stay private. Match field names exactly, set a
+                            timeout and log failures. A CRM problem should not stop your form from saving.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">Communication</span></div>
+                    <h2>Explaining Technical Problems in Simple Words</h2>
+                    <p>Good communication saves time.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Say what is happening, who is affected and what you will do next. Avoid jargon, use a
+                            screenshot or example and confirm the other person understood.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">Planning</span></div>
+                    <h2>How to Estimate a Development Task</h2>
+                    <p>Break big work into small parts.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>List the screens, data and integrations, estimate each one and add time for testing. Mention
+                            what is unclear and update the estimate early if the scope changes.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">Problem Solving</span></div>
+                    <h2>A Calm Method for Debugging</h2>
+                    <p>Find the cause before changing code.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Reproduce the problem, read the console and server logs, and change one thing at a time.
+                            After fixing it, test nearby features and note the cause.</p>
+                    </details>
+                </article>
+                <article class="blog-post-card">
+                    <div class="meta"><span class="tag">Teamwork</span></div>
+                    <h2>Giving and Taking Code Review Feedback</h2>
+                    <p>Review the code, not the person.</p>
+                    <details>
+                        <summary>Read more</summary>
+                        <p>Keep changes small, explain why you made them and ask questions instead of ordering. When you
+                            receive feedback, understand it first and then reply or fix.</p>
+                    </details>
+                </article>
             </div>
         </section>
     </main>
@@ -259,11 +491,17 @@
     <footer>
         <div class="footer">
             <div class="social-icons">
-                <a href="https://www.facebook.com/profile.php?id=100068092726962" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
-                <a href="https://github.com/Sarvjeet987" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.instagram.com/techsarvjeet/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="https://www.linkedin.com/in/%F0%9D%97%A6%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%83%F0%9D%97%B7%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81-%F0%9D%97%9E%F0%9D%98%82%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BF-4b0488251/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://youtube.com/@tech.sarvjeet?si=l_ByVPaYG1SvGUt9" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-square-youtube"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=100068092726962" target="_blank"
+                    rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://github.com/Sarvjeet987" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/techsarvjeet/?hl=en" target="_blank" rel="noopener noreferrer"
+                    aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/%F0%9D%97%A6%F0%9D%97%AE%F0%9D%97%BF%F0%9D%98%83%F0%9D%97%B7%F0%9D%97%B2%F0%9D%97%B2%F0%9D%98%81-%F0%9D%97%9E%F0%9D%98%82%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BF-4b0488251/"
+                    target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://youtube.com/@tech.sarvjeet?si=l_ByVPaYG1SvGUt9" target="_blank"
+                    rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-square-youtube"></i></a>
             </div>
             <div class="text">
                 <p>© 2026 Crafted with care by <a href="index.html">Sarvjeet Kumar</a>. All Rights Reserved.</p>
@@ -272,6 +510,47 @@
     </footer>
 
     <script src="script.js"></script>
+    <script>
+        (() => {
+            const grid = document.querySelector('.blog-grid');
+            if (!grid || !('IntersectionObserver' in window)) return;
+
+            const cards = Array.from(grid.children);
+            const step = 4;
+            let shown = step;
+            const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            cards.forEach((card, i) => { card.hidden = i >= shown; });
+            if (cards.length <= step) return;
+
+            const loader = document.createElement('div');
+            loader.className = 'blog-loader';
+            loader.setAttribute('aria-label', 'Loading more articles');
+            grid.after(loader);
+
+            const observer = new IntersectionObserver((entries) => {
+                if (!entries[0].isIntersecting) return;
+                observer.unobserve(loader);
+
+                setTimeout(() => {
+                    cards.slice(shown, shown + step).forEach((card, i) => {
+                        card.hidden = false;
+                        if (!calm) {
+                            card.animate(
+                                [{ opacity: 0, transform: 'translateY(30px)' }, { opacity: 1, transform: 'none' }],
+                                { duration: 600, delay: i * 120, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'backwards' }
+                            );
+                        }
+                    });
+                    shown += step;
+                    if (shown >= cards.length) loader.remove();
+                    else observer.observe(loader);
+                }, 250);
+            }, { rootMargin: '0px 0px 300px 0px' });
+
+            observer.observe(loader);
+        })();
+    </script>
 </body>
 
 </html>
